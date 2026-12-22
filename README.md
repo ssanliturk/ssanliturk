@@ -1,13 +1,14 @@
 # Hi, I'm Süleyman Şanlıtürk
 
-**Full-Stack Developer | SaaS & E-commerce Solutions**
+**Full-Stack Developer | SaaS & Global E-commerce Solutions**
 
-I build custom software, scalable SaaS platforms, and e-commerce solutions that simplify business operations. My work focuses on connecting web applications, financial systems, marketplaces, and third-party services through APIs and automation.
+I develop custom software, SaaS platforms, and e-commerce applications that simplify business operations. My experience includes building multiple Shopify apps, delivering e-commerce projects for international markets, and developing integrations with APIs, marketplaces, and financial systems.
 
 ### What I work on
 
 - **[Enabase](https://www.enabase.com)** — cloud-based business management, accounting, and commerce.
-- **[Logic360](https://logic360.com)** — software and integrations for e-commerce operations.
+- **Shopify app development** — custom apps and integrations designed to support merchants and automate workflows.
+- **Global e-commerce projects** — scalable online stores, WooCommerce solutions, and connected business systems.
 
 ### Technologies & expertise
 
@@ -15,4 +16,4 @@ PHP · JavaScript · Node.js · MySQL · Shopify · WooCommerce · REST APIs · 
 
 ### Connect
 
-[LinkedIn](https://www.linkedin.com/in/suleymansanliturk/) · [Enabase](https://github.com/enabase-com) · [Logic360](https://github.com/logic360)
+[LinkedIn](https://www.linkedin.com/in/suleymansanliturk/) · [Enabase](https://github.com/enabase-com) · [Website](https://www.enabase.com)

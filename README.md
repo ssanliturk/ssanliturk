@@ -10,9 +10,9 @@ I develop custom software, SaaS platforms, and e-commerce applications that simp
 - **Shopify app development** — custom apps and integrations designed to support merchants and automate workflows.
 - **Global e-commerce projects** — scalable online stores, marketplace integrations, and connected business systems.
 
-### Technologies & expertise
+### Where experience meets AI
 
-PHP · JavaScript · Node.js · MySQL · Shopify · REST APIs · SaaS development · Business automation
+I combine years of hands-on software development experience with artificial intelligence to solve complex problems, accelerate development, and build smarter, more scalable solutions with a strong focus on engineering quality and real-world business value.
 
 ### Connect
 

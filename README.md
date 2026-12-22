@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Süleyman Şanlıtürk
 
-<!--
-**ssanliturk/ssanliturk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full-Stack Developer | SaaS & E-commerce Solutions**
 
-Here are some ideas to get you started:
+I build custom software, scalable SaaS platforms, and e-commerce solutions that simplify business operations. My work focuses on connecting web applications, financial systems, marketplaces, and third-party services through APIs and automation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I work on
+
+- **[Enabase](https://www.enabase.com)** — cloud-based business management, accounting, and commerce.
+- **[Logic360](https://logic360.com)** — software and integrations for e-commerce operations.
+
+### Technologies & expertise
+
+PHP · JavaScript · Node.js · MySQL · Shopify · WooCommerce · REST APIs · SaaS development · Business automation
+
+### Connect
+
+[LinkedIn](https://www.linkedin.com/in/suleymansanliturk/) · [Enabase](https://github.com/enabase-com) · [Logic360](https://github.com/logic360)
